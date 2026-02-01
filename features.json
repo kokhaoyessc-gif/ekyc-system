@@ -1,0 +1,24 @@
+{
+  "persistence_enabled": false,
+  "app_name": "eKYC Identity Verification",
+  "avoids_browser_dialogs": true,
+  "avoids_viewport_units": true,
+  "verified_editable_features_usage": true,
+  "edit_panel": {
+    "header_label": {
+      "type": "label",
+      "text": "System Settings",
+      "size": "large"
+    },
+    "company_name": {
+      "type": "text_input",
+      "label": "Company Name",
+      "placeholder": "Enter company name"
+    },
+    "system_title": {
+      "type": "text_input",
+      "label": "System Title",
+      "placeholder": "Enter system title"
+    }
+  }
+}
